@@ -1,10 +1,10 @@
 {
-  "version": "2026.11.24.1202",
-  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.11.24.1202/qnys.apk",
-  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.11.24.1202/qnys.apk",
-  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.11.24.1202/qnys.apk",
-  "notes": "修手机更新同步不了：填过的电脑地址连不上时自动回退官方源。成人内容仍严格隔离（影视/漫画/音乐入口搜不到）。",
-  "md5": "7744aa576d3235c8dd14d1608d1e5d4b",
-  "size": 22253152,
-  "sha256": "8e416d77c447b7b977657bbdf6ae5c04370882669ba61fbf47213453f01fc8b9"
+  "version": "2026.12.15.0900",
+  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
+  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
+  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
+  "notes": "片源增至45个(只增不减)+优先排可播源；修冷启动搜索卡顿/0条(12.8s→2.8s)；修音乐榜单/歌词/下载与播放恢复；补强成人白名单过滤与下载续传及多项安全漏洞。",
+  "md5": "9341c30afa4845fc975b239e613e10a4",
+  "size": 22277728,
+  "sha256": "70f8957da27f3e9d99161c8dbddd2270c6d3443249ac6547e1584aa20b0ce92f"
 }
