@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.15.0900",
-  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
-  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
-  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.0900/qnys.apk",
-  "notes": "片源增至45个(只增不减)+优先排可播源；修冷启动搜索卡顿/0条(12.8s→2.8s)；修音乐榜单/歌词/下载与播放恢复；补强成人白名单过滤与下载续传及多项安全漏洞。",
-  "md5": "9341c30afa4845fc975b239e613e10a4",
-  "size": 22277728,
-  "sha256": "70f8957da27f3e9d99161c8dbddd2270c6d3443249ac6547e1584aa20b0ce92f"
+  "version": "2026.12.15.1900",
+  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
+  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
+  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
+  "notes": "自动切除m3u8赌博插播广告；片源增至51个(新增淘片/茅台/红牛3/猫眼/爱奇艺采集/樱花)；一部片自动聚合多源线路+免VPN可播源渐进秒选；新增最新大片/国内大片/国外大片专区。",
+  "md5": "80373b3db97de5d2405e50bb46e12565",
+  "size": 22302304,
+  "sha256": "157f9663b3b8ac1b7a0709fa4a656b0be2b111ebd1e4ad7dcd7fa04238020e4c"
 }
