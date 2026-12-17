@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.15.1900",
-  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
-  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
-  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.1900/qnys.apk",
-  "notes": "自动切除m3u8赌博插播广告；片源增至51个(新增淘片/茅台/红牛3/猫眼/爱奇艺采集/樱花)；一部片自动聚合多源线路+免VPN可播源渐进秒选；新增最新大片/国内大片/国外大片专区。",
-  "md5": "80373b3db97de5d2405e50bb46e12565",
-  "size": 22302304,
-  "sha256": "157f9663b3b8ac1b7a0709fa4a656b0be2b111ebd1e4ad7dcd7fa04238020e4c"
+  "version": "2026.12.15.2200",
+  "apk": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2200/qnys.apk",
+  "apk2": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2200/qnys.apk",
+  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2200/qnys.apk",
+  "notes": "华为平板/手机离线下载全面支持 AES-128 自动解密（硬件加速+零依赖兜底）；4线程并发下载+断点重试更快更稳；自动去赌博插播广告、修复 fMP4 初始化头与假图片TS前缀，并优化华为下载文件名与进度显示。",
+  "md5": "e939549c790b461782d41f436abbb776",
+  "size": 22330976,
+  "sha256": "d383d1fa468f83166ad14dc8415b9b43ea026ddd1f676a90a8c26cbe0521a809"
 }
