@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.15.2300",
-  "apk": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2300/qnys.apk",
-  "apk2": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2300/qnys.apk",
-  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2300/qnys.apk",
-  "notes": "修复下载进度弹窗被底部播放器遮挡的问题：顶部常驻「⬇ 下载」按钮+悬浮进度角标、居中置顶进度条面板、下完自动弹窗提醒，并醒目标注保存位置（文件管理 → 内部存储 → Download）；同步补齐更新下载通知栏提示。",
-  "md5": "af4938c382debf4ffbdb5fe6e2d70d08",
-  "size": 22330976,
-  "sha256": "7b7a795e2d0db95e94947220556c886124c4350a00a5045e223af48d37696a1e"
+  "version": "2026.12.15.2400",
+  "apk": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
+  "apk2": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
+  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
+  "notes": "安全与下载全面重构：新增文件头魔数安检门（拦截伪装APK/EXE/脚本）；支持Android/华为平板后台与锁屏保活下载（通知栏实时进度条+断点续传）；100%自动存入「文件管理→下载/全能影音」（免点保存、中文片名）；软件内一键「▶ 离线播放」（.ts/.mp4断网秒播可拖进度条）与「🗑 删除」。",
+  "md5": "c947c6e46c76585d72ff29a8c1b96d2f",
+  "size": 22368068,
+  "sha256": "4da7e57380b6cb6b60c694c9a174a4361391e2d65967574e120122aef5cff276"
 }
