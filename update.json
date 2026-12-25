@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.15.2400",
-  "apk": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
-  "apk2": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
-  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2400/qnys.apk",
-  "notes": "安全与下载全面重构：新增文件头魔数安检门（拦截伪装APK/EXE/脚本）；支持Android/华为平板后台与锁屏保活下载（通知栏实时进度条+断点续传）；100%自动存入「文件管理→下载/全能影音」（免点保存、中文片名）；软件内一键「▶ 离线播放」（.ts/.mp4断网秒播可拖进度条）与「🗑 删除」。",
-  "md5": "c947c6e46c76585d72ff29a8c1b96d2f",
+  "version": "2026.12.15.2500",
+  "apk": "https://gh-proxy.com/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2500/qnys.apk",
+  "apk2": "https://ghfast.top/https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2500/qnys.apk",
+  "apk3": "https://github.com/ganggege8888/misc/releases/download/v2026.12.15.2500/qnys.apk",
+  "notes": "修复竖屏点全屏后横竖屏反复来回切换的问题（兼容华为平板手势侧滑退全屏、分屏/浮窗防乱转屏）；同步完成安卓外壳 3 项安全加固（锁死本机 WebView 导航、严格校验官方更新包白名单防双编码绕过、安卓 13+ 主动申请通知栏权限保后台下载进度可见）及电脑端火绒误报根治；全部 51 个片源完整保留。",
+  "md5": "c355611a162d34e67aa1ed9c53202824",
   "size": 22368068,
-  "sha256": "4da7e57380b6cb6b60c694c9a174a4361391e2d65967574e120122aef5cff276"
+  "sha256": "559d0f3290a63a8a6c62dbb93127de9f9e6ca9e75292586de9200df018b0fccb"
 }
